@@ -71,7 +71,7 @@ export function SiteNavbar() {
           </Link>
 
           <a
-            href="https://github.com"
+            href="https://github.com/Sarthak-agr2704/ScopeZero"
             target="_blank"
             rel="noreferrer"
             className="inline-flex items-center gap-1.5 text-[12.5px] font-medium text-fg-muted hover:text-fg transition-colors"
