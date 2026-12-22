@@ -1,0 +1,25 @@
+# Dependencies & build output
+node_modules
+dist
+coverage
+
+# Testing artifacts
+playwright-report
+test-results
+
+# Deployment & local caches
+.vercel
+*.log
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode
+.idea
+*.local

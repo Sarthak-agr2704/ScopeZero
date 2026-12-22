@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 40" fill="none">
+  <polygon points="20,2 35,10.5 35,29.5 20,38 5,29.5 5,10.5" fill="#151515" stroke="#3D3D3D" stroke-width="1.2"/>
+  <polygon points="20,4.8 32.6,12 32.6,28 20,35.2 7.4,28 7.4,12" fill="#080808" stroke="#E50914" stroke-width="1.2"/>
+  <polygon points="20,10.2 26.8,14.1 26.8,25.9 20,29.8 13.2,25.9 13.2,14.1" stroke="#F1F1F1" stroke-width="2" fill="none"/>
+  <line x1="20" y1="7.2" x2="20" y2="10.2" stroke="#FF2636" stroke-width="1.5"/>
+  <line x1="20" y1="29.8" x2="20" y2="32.8" stroke="#FF2636" stroke-width="1.5"/>
+  <polygon points="20,17.4 22.3,18.7 22.3,21.3 20,22.6 17.7,21.3 17.7,18.7" fill="#E50914"/>
+  <text x="46" y="26.5" font-family="Space Grotesk, Inter, system-ui, sans-serif" font-size="21" font-weight="600" letter-spacing="-0.03em" fill="#F1F1F1">SCOPE<tspan fill="#E50914">ZERO</tspan></text>
+</svg>

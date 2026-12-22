@@ -1,0 +1,360 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme inline {
+  --font-display: "Space Grotesk", "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-bg: var(--sz-bg);
+  --color-bg-2: var(--sz-bg-2);
+  --color-surface: var(--sz-surface);
+  --color-surface-2: var(--sz-surface-2);
+  --color-doc: var(--sz-doc);
+  --color-rail: var(--sz-rail);
+  --color-bar: var(--sz-bar);
+  --color-hover: var(--sz-hover);
+  --color-fg: var(--sz-fg);
+  --color-fg-muted: var(--sz-fg-muted);
+  --color-fg-subtle: var(--sz-fg-subtle);
+  --color-border: var(--sz-border);
+  --color-border-strong: var(--sz-border-strong);
+  --color-accent: var(--sz-accent);
+  --color-accent-bright: var(--sz-accent-bright);
+  --color-accent-dark: var(--sz-accent-dark);
+  --color-accent-hover: var(--sz-accent-hover);
+  --color-accent-soft: var(--sz-accent-soft);
+
+  --color-confirmed: var(--sz-confirmed);
+  --color-confirmed-bg: var(--sz-confirmed-bg);
+  --color-confirmed-border: var(--sz-confirmed-border);
+
+  --color-unclear: var(--sz-unclear);
+  --color-unclear-bg: var(--sz-unclear-bg);
+  --color-unclear-border: var(--sz-unclear-border);
+
+  --color-missing: var(--sz-missing);
+  --color-missing-bg: var(--sz-missing-bg);
+  --color-missing-border: var(--sz-missing-border);
+}
+
+/* Light Theme — Crisp Architectural Grey, Obsidian Ink & Crimson Red */
+:root {
+  --sz-bg: #F2F2F4;
+  --sz-bg-2: #EAEAEF;
+  --sz-surface: #FFFFFF;
+  --sz-surface-2: #F6F6F8;
+  --sz-doc: #FFFFFF;
+  --sz-rail: #F4F4F6;
+  --sz-bar: #ECECF0;
+  --sz-hover: #E6E6EB;
+  --sz-fg: #111114;
+  --sz-fg-muted: #4A4A52;
+  --sz-fg-subtle: #6E6E78;
+  --sz-border: #D2D2DA;
+  --sz-border-strong: #A6A6B2;
+  --sz-accent: #C90812;
+  --sz-accent-bright: #DC141E;
+  --sz-accent-dark: #8F060D;
+  --sz-accent-hover: #A8060E;
+  --sz-accent-soft: rgba(201, 8, 18, 0.08);
+
+  --sz-confirmed: #0F7A55;
+  --sz-confirmed-bg: rgba(15, 122, 85, 0.09);
+  --sz-confirmed-border: rgba(15, 122, 85, 0.30);
+
+  --sz-unclear: #9A5B06;
+  --sz-unclear-bg: rgba(154, 91, 6, 0.09);
+  --sz-unclear-border: rgba(154, 91, 6, 0.30);
+
+  --sz-missing: #C41C2E;
+  --sz-missing-bg: rgba(196, 28, 46, 0.08);
+  --sz-missing-border: rgba(196, 28, 46, 0.30);
+
+  --sz-evidence-confirmed: rgba(15, 122, 85, 0.14);
+  --sz-evidence-confirmed-active: rgba(15, 122, 85, 0.26);
+  --sz-evidence-unclear: rgba(180, 106, 8, 0.16);
+  --sz-evidence-unclear-active: rgba(180, 106, 8, 0.29);
+
+  --sz-shadow-xs: 0 1px 2px rgba(8, 8, 8, 0.06);
+  --sz-shadow-sm: 0 2px 6px rgba(8, 8, 8, 0.08);
+  --sz-shadow-md: 0 14px 32px -10px rgba(8, 8, 8, 0.16);
+  --sz-scroll-thumb: #C4C4CE;
+  --sz-scroll-thumb-hover: #9E9EAA;
+  --sz-hex-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66ZM28 98L0 82L0 50L28 34L56 50L56 82L28 98Z' fill='none' stroke='%23B8B8C4' stroke-width='0.75' stroke-opacity='0.5'/%3E%3C/svg%3E");
+  --sz-stripe: rgba(0, 0, 0, 0.035);
+  --sz-line-hover: rgba(0, 0, 0, 0.025);
+}
+
+/* Signature Obsidian Red Theme (default) */
+.dark {
+  --sz-bg: #080808;
+  --sz-bg-2: #101010;
+  --sz-surface: #151515;
+  --sz-surface-2: #1C1C1C;
+  --sz-doc: #0C0C0C;
+  --sz-rail: #0C0C0C;
+  --sz-bar: #0A0A0A;
+  --sz-hover: #242424;
+  --sz-fg: #F1F1F1;
+  --sz-fg-muted: #A6A6A6;
+  --sz-fg-subtle: #777777;
+  --sz-border: #2A2A2A;
+  --sz-border-strong: #3D3D3D;
+  --sz-accent: #E50914;
+  --sz-accent-bright: #FF2636;
+  --sz-accent-dark: #79080E;
+  --sz-accent-hover: #FF2636;
+  --sz-accent-soft: rgba(229, 9, 20, 0.13);
+
+  --sz-confirmed: #36C98F;
+  --sz-confirmed-bg: rgba(54, 201, 143, 0.10);
+  --sz-confirmed-border: rgba(54, 201, 143, 0.30);
+
+  --sz-unclear: #E9B44C;
+  --sz-unclear-bg: rgba(233, 180, 76, 0.10);
+  --sz-unclear-border: rgba(233, 180, 76, 0.32);
+
+  --sz-missing: #FF5263;
+  --sz-missing-bg: rgba(255, 82, 99, 0.11);
+  --sz-missing-border: rgba(255, 82, 99, 0.34);
+
+  --sz-evidence-confirmed: rgba(54, 201, 143, 0.16);
+  --sz-evidence-confirmed-active: rgba(54, 201, 143, 0.30);
+  --sz-evidence-unclear: rgba(233, 180, 76, 0.18);
+  --sz-evidence-unclear-active: rgba(233, 180, 76, 0.34);
+
+  --sz-shadow-xs: 0 1px 0 rgba(255, 255, 255, 0.03), 0 1px 2px rgba(0, 0, 0, 0.55);
+  --sz-shadow-sm: 0 1px 0 rgba(255, 255, 255, 0.04), 0 4px 14px rgba(0, 0, 0, 0.65);
+  --sz-shadow-md: 0 20px 50px -12px rgba(0, 0, 0, 0.85), 0 0 0 1px rgba(255, 255, 255, 0.03);
+  --sz-scroll-thumb: #2F2F2F;
+  --sz-scroll-thumb-hover: #454545;
+  --sz-hex-url: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='98' viewBox='0 0 56 98'%3E%3Cpath d='M28 66L0 50L0 16L28 0L56 16L56 50L28 66ZM28 98L0 82L0 50L28 34L56 50L56 82L28 98Z' fill='none' stroke='%232A2A2A' stroke-width='0.75' stroke-opacity='0.55'/%3E%3C/svg%3E");
+  --sz-stripe: rgba(255, 255, 255, 0.025);
+  --sz-line-hover: rgba(255, 255, 255, 0.015);
+}
+
+@layer base {
+  html {
+    background-color: var(--sz-bg);
+    color: var(--sz-fg);
+    font-family: var(--font-sans);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background-color: var(--sz-bg);
+    color: var(--sz-fg);
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+  }
+
+  *:focus-visible {
+    outline: 1.5px solid var(--sz-accent-bright);
+    outline-offset: 2px;
+  }
+
+  ::selection {
+    background-color: rgba(229, 9, 20, 0.32);
+    color: #ffffff;
+  }
+}
+
+/* ── Obsidian Red Industrial Surface & Geometry Utilities ── */
+
+/* Precision chamfered corners inspired by Industrial Armour reference */
+.sz-cut {
+  clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 10px 100%, 0 calc(100% - 10px));
+}
+
+.sz-cut-sm {
+  clip-path: polygon(0 0, calc(100% - 6px) 0, 100% 6px, 100% 100%, 6px 100%, 0 calc(100% - 6px));
+}
+
+.sz-cut-tr {
+  clip-path: polygon(0 0, calc(100% - 14px) 0, 100% 14px, 100% 100%, 0 100%);
+}
+
+/* Matte metallic layered panel */
+.sz-metal-panel {
+  background: linear-gradient(180deg, var(--sz-surface-2) 0%, var(--sz-surface) 38px, var(--sz-bg-2) 100%);
+  border: 1px solid var(--sz-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.045), var(--sz-shadow-sm);
+}
+
+.sz-metal-header {
+  background: linear-gradient(180deg, var(--sz-surface-2) 0%, var(--sz-surface) 100%);
+  border-bottom: 1px solid var(--sz-border);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+/* Subtle diagonal brushed metallic striations for transitions/dividers */
+.sz-diagonal-seam {
+  background-image: repeating-linear-gradient(
+    -45deg,
+    transparent,
+    transparent 8px,
+    var(--sz-stripe) 8px,
+    var(--sz-stripe) 9px
+  );
+}
+
+/* Subtle SVG honeycomb backdrop for empty states / header strips ONLY (never behind body copy) */
+.sz-hex-subtle {
+  background-image: var(--sz-hex-url);
+  background-size: 56px 98px;
+}
+
+/* Thin crimson edge seam */
+.sz-seam-top {
+  position: relative;
+}
+
+.sz-seam-top::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent 0%, var(--sz-accent-dark) 20%, var(--sz-accent) 50%, var(--sz-accent-dark) 80%, transparent 100%);
+  opacity: 0.75;
+  pointer-events: none;
+}
+
+/* Evidence Lens marks inside Source Document */
+.ev-mark {
+  border-radius: 2px;
+  padding: 1px 3px;
+  cursor: pointer;
+  transition: background-color 140ms ease, box-shadow 140ms ease, border-color 140ms ease;
+  color: inherit;
+  text-decoration: none;
+}
+
+.ev-mark-confirmed {
+  background-color: var(--sz-evidence-confirmed);
+  border-bottom: 1.5px solid var(--sz-confirmed);
+}
+
+.ev-mark-confirmed:hover,
+.ev-mark-confirmed.ev-mark-active {
+  background-color: var(--sz-evidence-confirmed-active);
+  box-shadow: 0 0 0 1px var(--sz-confirmed), 0 0 10px -2px rgba(54, 201, 143, 0.45);
+}
+
+.ev-mark-unclear {
+  background-color: var(--sz-evidence-unclear);
+  border-bottom: 1.5px dashed var(--sz-unclear);
+}
+
+.ev-mark-unclear:hover,
+.ev-mark-unclear.ev-mark-active {
+  background-color: var(--sz-evidence-unclear-active);
+  box-shadow: 0 0 0 1px var(--sz-unclear), 0 0 10px -2px rgba(233, 180, 76, 0.45);
+}
+
+/* Crisp crimson primary hover illumination (restrained) */
+.sz-btn-crimson {
+  background-color: var(--sz-accent);
+  color: #ffffff;
+  border: 1px solid rgba(255, 38, 54, 0.45);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.16), 0 1px 2px rgba(0, 0, 0, 0.55);
+  transition: background-color 160ms ease, box-shadow 160ms ease, border-color 160ms ease;
+}
+
+.sz-btn-crimson:hover {
+  background-color: var(--sz-accent-bright);
+  border-color: rgba(255, 82, 99, 0.75);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.22), 0 0 18px -4px rgba(229, 9, 20, 0.65);
+}
+
+/* Precision thin scrollbars */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--sz-bg);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--sz-scroll-thumb);
+  border-radius: 1px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--sz-scroll-thumb-hover);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Exported Project Brief: clean WHITE-PAPER professional document format */
+@media print {
+  @page {
+    margin: 16mm;
+  }
+
+  html,
+  body,
+  .dark,
+  #root {
+    background: #ffffff !important;
+    color: #111111 !important;
+    color-scheme: light !important;
+  }
+
+  .no-print {
+    display: none !important;
+  }
+
+  .print-only {
+    display: block !important;
+  }
+
+  .brief-print-container {
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    max-width: 100% !important;
+    width: 100% !important;
+    background: #ffffff !important;
+    color: #111111 !important;
+  }
+
+  .brief-print-container h2,
+  .brief-print-container h3,
+  .brief-print-container p,
+  .brief-print-container span {
+    color: #111111 !important;
+  }
+
+  .brief-print-container header {
+    border-bottom: 1.5px solid #d4d4d8 !important;
+  }
+
+  .brief-print-container textarea {
+    display: none !important;
+  }
+}
+
+.print-only {
+  display: none;
+}
